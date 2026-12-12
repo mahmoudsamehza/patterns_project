@@ -1,0 +1,23 @@
+# build output
+build/
+build-*/
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+
+# Qt Creator / IDE files
+.qtcreator/
+*.user
+*.user.*
+.qtc_clangd/
+.vs/
+.vscode/
+.idea/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
